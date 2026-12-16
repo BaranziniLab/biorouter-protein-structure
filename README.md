@@ -4,7 +4,7 @@ A Biorouter extension for RCSB PDB, AlphaFold DB and UniProt.
 
 Read protein structure and sequence resources from RCSB PDB, AlphaFold DB and UniProt. Read only, no key needed.
 
-Current version: **0.2.2**
+Current version: **0.2.3**
 
 This is a Biorouter extension (a `.brxt` bundle) built on the BRXT adapter kit
 1.1.0. Install it from BAAM in Biorouter, or from a file:
